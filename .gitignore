@@ -21,6 +21,3 @@ htmlcov/
 build/
 dist/
 
-# Local dataset files (downloaded/generated)
-/data/raw/goodread.csv
-/data/processed/books.csv
